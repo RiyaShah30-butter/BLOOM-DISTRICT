@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom District | Premium Flower Shop</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-flower1"></i> Bloom District
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="shop.html">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a class="nav-link position-relative" href="cart.html">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span class="cart-badge" id="nav-cart-badge" style="display: none;">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" style="background-image: url('images/hero_bg.png');">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Fresh Flowers Delivered With Love</h1>
+                <p>Express your emotions with our premium hand-tied bouquets and exotic floral arrangements. Perfect for every occasion.</p>
+                <a href="shop.html" class="btn btn-primary-custom btn-lg">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Shop by Category</h2>
+                <p>Discover our beautiful collection categorized just for you</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card" onclick="window.location.href='shop.html'">
+                        <img src="images/red_roses.png" alt="Roses">
+                        <div class="category-overlay">
+                            <h3>Roses 🌹</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card" onclick="window.location.href='shop.html'">
+                        <img src="images/white_lilies.png" alt="Lilies">
+                        <div class="category-overlay">
+                            <h3>Lilies 🌸</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card" onclick="window.location.href='shop.html'">
+                        <img src="images/pink_tulips.png" alt="Tulips">
+                        <div class="category-overlay">
+                            <h3>Tulips 🌷</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card" onclick="window.location.href='shop.html'">
+                        <img src="images/hero_bg.png" alt="Orchids">
+                        <div class="category-overlay">
+                            <h3>Orchids 🌼</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Best Sellers</h2>
+                <p>Hand-picked for perfection, guaranteed to bring a smile</p>
+            </div>
+            <div class="row g-4">
+                <!-- Product 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card" data-id="1">
+                        <div class="product-img-wrapper">
+                            <img src="images/red_roses.png" class="product-img" alt="Red Rose Bouquet">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="product-title">Red Rose Bouquet</h4>
+                            <div class="product-price">₹4,999</div>
+                            <button class="btn btn-outline-custom w-100 add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card" data-id="2">
+                        <div class="product-img-wrapper">
+                            <img src="images/white_lilies.png" class="product-img" alt="White Lily Bunch">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="product-title">White Lily Bunch</h4>
+                            <div class="product-price">₹6,499</div>
+                            <button class="btn btn-outline-custom w-100 add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card" data-id="3">
+                        <div class="product-img-wrapper">
+                            <img src="images/pink_tulips.png" class="product-img" alt="Pink Tulips">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="product-title">Pink Tulips</h4>
+                            <div class="product-price">₹8,999</div>
+                            <button class="btn btn-outline-custom w-100 add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="shop.html" class="btn btn-primary-custom">View All Flowers</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding bg-light-green">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        <p class="testimonial-text">"Absolutely beautiful flowers! They lasted so long and the packaging was so premium. Highly recommended!"</p>
+                        <h5 class="testimonial-author">- Sarah Jenkins</h5>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        <p class="testimonial-text">"Bloom District delivered right on time for my anniversary. My wife was in tears. Thank you!"</p>
+                        <h5 class="testimonial-author">- Mark T.</h5>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                        <p class="testimonial-text">"The pink tulips I ordered were so cute. Customer service is fantastic. Found my permanent florist."</p>
+                        <h5 class="testimonial-author">- Emily Chen</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section mt-5 mx-4">
+        <div class="container">
+            <h2 class="mb-3 font-playfair">Join The Bloom District</h2>
+            <p class="mb-4">Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary-custom">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="d-flex align-items-center gap-2"><i class="bi bi-flower1"></i> Bloom District</h5>
+                    <p class="text-white-50">Premium flower boutique delivering emotions through beautiful floral arrangements.</p>
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Shop Links</h5>
+                    <a href="shop.html">All Products</a>
+                    <a href="#">Best Sellers</a>
+                    <a href="#">New Arrivals</a>
+                    <a href="#">Track Order</a>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Information</h5>
+                    <a href="about.html">About Us</a>
+                    <a href="#">Delivery Info</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>Contact Us</h5>
+                    <p class="text-white-50 mb-1"><i class="bi bi-geo-alt me-2"></i> Bloom District, CG Road, Ahmedabad, Gujarat, India</p>
+                    <p class="text-white-50 mb-1"><i class="bi bi-telephone me-2"></i> +91 98765 43210</p>
+                    <p class="text-white-50"><i class="bi bi-envelope me-2"></i> hello@bloomdistrict.in</p>
+                </div>
+            </div>
+            <div class="text-center text-white-50 mt-4 pt-4 border-top border-secondary">
+                <small>&copy; 2026 Bloom District. All rights reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
